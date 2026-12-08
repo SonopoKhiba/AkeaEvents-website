@@ -1,5 +1,3 @@
-# ITC327W
-...
 # Décor & Events Booking Platform
 
 A cross-platform booking and portfolio management system for a décor/events business, allowing customers to browse past work, get instant cost estimates, and submit booking inquiries — while giving the owner a single dashboard to manage inquiries, pricing, and portfolio content.
@@ -38,7 +36,7 @@ Customers currently have to message the owner directly (e.g. via WhatsApp) to se
 | Mchaisa M | Michael-23-bloem |  |
  | Motlhakane M | ValiantAlias |  |
  | Ramotete KJ | Kat-7-coder |  |
- | Khiba SP | SonopoKhiba |  |
+ | Khiba SP | SonopoKhiba | Built Portfolio, Catalogue, My Quotes, Estimate and FAQs pages; Figma wireframes for ASP.NET web app |
  | Modisana MD | Robert-67 |  |
  | Semela K | WANO-10 |  |
  | Phahlane LG | Galalentsang_Phahlane |  |
